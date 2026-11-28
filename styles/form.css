@@ -157,5 +157,3 @@ footer p { margin: .15rem 0; }
   .checks { grid-template-columns: 1fr 1fr; }
   input[type="submit"] { justify-self: start; }
 }
-
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
