@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Submitted</title>
+  <meta name="description" content="Confirmation of your product review.">
+  <meta name="author" content="Citlalli Ahumada">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/form.css">
+</head>
+<body>
+  <header>
+    <h1>Thanks for your review</h1>
+    <p>Here is what you submitted.</p>
+  </header>
+
+  <main>
+    <section class="summary">
+      <p class="counter">Reviews completed in this browser: <strong id="count"></strong></p>
+      <dl>
+        <div><dt>Product</dt><dd id="r-product"></dd></div>
+        <div><dt>Overall rating</dt><dd id="r-rating"></dd></div>
+        <div><dt>Date of installation</dt><dd id="r-date"></dd></div>
+        <div><dt>Useful features</dt><dd id="r-features"></dd></div>
+        <div><dt>Written review</dt><dd id="r-text"></dd></div>
+        <div><dt>Name</dt><dd id="r-user"></dd></div>
+      </dl>
+      <a class="button" href="form.html">Write another review</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Citlalli Ahumada</p>
+    <p id="lastModified"></p>
+  </footer>
+
+  <script src="scripts/products.js"></script>
+  <script src="scripts/review.js"></script>
+  <script src="scripts/footer.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Review Form</title>
+  <meta name="description" content="Share your review of a product: pick the product, rate it, and tell us what worked.">
+  <meta name="author" content="Citlalli Ahumada">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/form.css">
+</head>
+<body>
+  <header>
+    <h1>Review a product</h1>
+    <p>Tell us how it worked for you. Fields marked * are required.</p>
+  </header>
+
+  <main>
+    <form action="review.html" method="get">
+      <div class="field">
+        <label for="product">Product name *</label>
+        <select id="product" name="product" required>
+          <option value="" disabled selected>Select a Product ...</option>
+        </select>
+      </div>
+
+      <fieldset>
+        <legend>Overall rating *</legend>
+        <div class="stars">
+          <input type="radio" id="star5" name="rating" value="5" required>
+          <label for="star5"><span>5 stars</span></label>
+          <input type="radio" id="star4" name="rating" value="4">
+          <label for="star4"><span>4 stars</span></label>
+          <input type="radio" id="star3" name="rating" value="3">
+          <label for="star3"><span>3 stars</span></label>
+          <input type="radio" id="star2" name="rating" value="2">
+          <label for="star2"><span>2 stars</span></label>
+          <input type="radio" id="star1" name="rating" value="1">
+          <label for="star1"><span>1 star</span></label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="installdate">Date of installation *</label>
+        <input type="date" id="installdate" name="installdate" required>
+      </div>
+
+      <fieldset>
+        <legend>Useful features <span class="hint">(select all that apply)</span></legend>
+        <div class="checks">
+          <label class="check" for="feat-easy"><input type="checkbox" id="feat-easy" name="features" value="Easy to install"> Easy to install</label>
+          <label class="check" for="feat-durable"><input type="checkbox" id="feat-durable" name="features" value="Durable"> Durable</label>
+          <label class="check" for="feat-value"><input type="checkbox" id="feat-value" name="features" value="Great value"> Great value</label>
+          <label class="check" for="feat-design"><input type="checkbox" id="feat-design" name="features" value="Good design"> Good design</label>
+        </div>
+      </fieldset>
+
+      <div class="field">
+        <label for="review">Written review <span class="hint">(optional)</span></label>
+        <textarea id="review" name="review" rows="5"></textarea>
+      </div>
+
+      <div class="field">
+        <label for="username">Your name <span class="hint">(optional)</span></label>
+        <input type="text" id="username" name="username" autocomplete="name">
+      </div>
+
+      <input type="submit" value="Submit review">
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="currentyear"></span> Citlalli Ahumada</p>
+    <p id="lastModified"></p>
+  </footer>
+
+  <script src="scripts/products.js"></script>
+  <script src="scripts/form.js"></script>
+  <script src="scripts/footer.js"></script>
+</body>
+</html>
