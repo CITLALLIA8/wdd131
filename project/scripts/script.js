@@ -12,19 +12,19 @@ menuBtn.addEventListener("click", () => {
 
 // Product data
 const products = [
-    { id: "top1", name: "Blush Knit Top", category: "tops", price: 29.99, description: "Soft knit top with a relaxed fit." },
-    { id: "top2", name: "Classic White Tee", category: "tops", price: 19.99, description: "Everyday cotton tee, easy to layer." },
-    { id: "dress1", name: "Rose Midi Dress", category: "dresses", price: 54.99, description: "Flowy midi dress with a flattering waist." },
-    { id: "dress2", name: "Lilac Wrap Dress", category: "dresses", price: 59.99, description: "Light wrap dress for warm days." },
-    { id: "pants1", name: "Plum Wide-Leg Pants", category: "pants-skirts", price: 44.99, description: "High-waisted pants with a comfortable drape." },
-    { id: "skirt1", name: "Lavender Pleated Skirt", category: "pants-skirts", price: 39.99, description: "Pleated skirt that moves with you." },
-    { id: "jacket1", name: "Mauve Casual Jacket", category: "jackets", price: 69.99, description: "Lightweight jacket for cool evenings." },
-    { id: "jacket2", name: "Soft Lilac Blazer", category: "jackets", price: 74.99, description: "Relaxed blazer for work or weekends." }
+    { id: "imagen1", name: "Blush Knit Top", category: "tops", price: 29.99, description: "Soft knit top with a relaxed fit." },
+    { id: "imagen2", name: "Classic White Tee", category: "tops", price: 19.99, description: "Everyday cotton tee, easy to layer." },
+    { id: "imagen3", name: "Rose Midi Dress", category: "dresses", price: 54.99, description: "Flowy midi dress with a flattering waist." },
+    { id: "imagen4", name: "Lilac Wrap Dress", category: "dresses", price: 59.99, description: "Light wrap dress for warm days." },
+    { id: "imagen5", name: "Plum Wide-Leg Pants", category: "pants-skirts", price: 44.99, description: "High-waisted pants with a comfortable drape." },
+    { id: "imagen6", name: "Lavender Pleated Skirt", category: "pants-skirts", price: 39.99, description: "Pleated skirt that moves with you." },
+    { id: "imagen7", name: "Mauve Casual Jacket", category: "jackets", price: 69.99, description: "Lightweight jacket for cool evenings." },
+    { id: "imagen8", name: "Soft Lilac Blazer", category: "jackets", price: 74.99, description: "Relaxed blazer for work or weekends." }
 ];
 
 const productCard = p => `
     <article class="card">
-        <img src="images/${p.id}.svg" alt="${p.name}" width="320" height="320" loading="lazy">
+        <img src="images/${p.id}.jpg" alt="${p.name}" width="320" height="320" loading="lazy">
         <div>
             <h3>${p.name}</h3>
             <p>${p.description}</p>
